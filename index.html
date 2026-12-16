@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blazon Biotek Private Limited | Quality Pharmaceuticals</title>
+  <meta name="description" content="Blazon Biotek Private Limited delivers quality pharmaceutical solutions across multiple therapeutic categories.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Kaushan+Script&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- SVG icon sprite -->
+<svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h.01M12 14h.01M16 14h.01M8 17.5h.01M12 17.5h.01"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.800-1-8-4.500-8-9V6l8-3z"/><path d="M8.500 12l2.500 2.500 4.500-5"/></symbol>
+  <symbol id="i-capsule" viewBox="0 0 24 24"><rect x="7" y="2.500" width="10" height="19" rx="5"/><path d="M7 12h10"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="1.500"/><path d="M7 7V4h10v3M8 12h3v4H8zM14 12h3M14 15h3"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M5 6.500V6a2 2 0 0 1 2-2h9.500l1.500 2.500"/><rect x="3" y="6.500" width="18" height="14" rx="2"/><path d="M21 11h-4.500a2.500 2.500 0 0 0 0 5H21"/><path d="M16.500 13.500h.01"/><rect x="6.500" y="11" width="4" height="5.500" rx="2"/><path d="M6.500 13.750h4"/></symbol>
+  <symbol id="i-molecule" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.500"/><circle cx="5" cy="17" r="2.500"/><circle cx="19" cy="17" r="2.500"/><circle cx="12" cy="13" r="1.800"/><path d="M12 7.500v3.700M10.500 14l-3.500 1.800M13.500 14l3.500 1.800"/></symbol>
+  <symbol id="i-virus" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5M5 5l3.500 3.500M15.500 15.500L19 19M19 5l-3.500 3.500M8.500 15.500L5 19"/><path d="M10.500 11h.01M13.500 13h.01"/></symbol>
+  <symbol id="i-lungs" viewBox="0 0 24 24"><path d="M12 3v9M12 9c-1 1-2.500 1.500-3 3M12 9c1 1 2.500 1.500 3 3"/><path d="M9 7c-3 1-5.500 5-5.500 10 0 2 1 3 2.500 3s3.500-1 3.500-3V9.500M15 7c3 1 5.500 5 5.500 10 0 2-1 3-2.500 3s-3.500-1-3.500-3V9.500"/></symbol>
+  <symbol id="i-joint" viewBox="0 0 24 24"><path d="M9 3l-2 7c-.5 2 .5 3.500 2.500 4l2 .5M15 3l1 5.500"/><path d="M11.500 14.500L10 21M15.500 12l1.500 9"/><circle cx="14.500" cy="10.500" r="2.300"/><path d="M19 4l-1.200 2.200h2.400L19 8.400"/></symbol>
+  <symbol id="i-brain" viewBox="0 0 24 24"><path d="M12 4.500v15M12 6a3 3 0 0 0-5.500-1.500A3.200 3.200 0 0 0 4 9.500 3.300 3.300 0 0 0 4.500 15a3.200 3.200 0 0 0 4 4 2.800 2.800 0 0 0 3.500-1"/><path d="M12 6a3 3 0 0 1 5.500-1.500A3.200 3.200 0 0 1 20 9.500a3.300 3.300 0 0 1-.5 5.500 3.200 3.200 0 0 1-4 4 2.800 2.800 0 0 1-3.500-1"/><path d="M8 10.500h2.500M13.500 13.500H16"/></symbol>
+  <symbol id="i-stomach" viewBox="0 0 24 24"><path d="M9 3v4c0 1.500 1 2.500 2.500 2.500h2A5.500 5.500 0 0 1 19 15c0 3-2.500 5.500-5.500 5.500H8.500C6 20.500 4 18.500 4 16"/><path d="M4 16c0-1.700 1.300-3 3-3h3.500c1.400 0 2.500-1 2.500-2.500"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.500S3.500 15.500 3.500 9.300A4.700 4.700 0 0 1 12 6.600a4.700 4.700 0 0 1 8.500 2.700c0 6.200-8.500 11.200-8.500 11.200z"/><path d="M5.500 12h3l1.500-3 2.500 5.500 1.500-2.500h4"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-9 5-14 15-15 0 10-5 15-13 15H5z"/><path d="M4 21c3-6 7-10 12-13"/></symbol>
+  <symbol id="i-baby" viewBox="0 0 24 24"><circle cx="12" cy="12.500" r="7.500"/><path d="M9.500 11.500h.01M14.500 11.500h.01M9.500 15c1.500 1.300 3.500 1.300 5 0M12 5c-1.500-1.500-.5-3 1-2.500"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.500"/><path d="M16 16l4.500 4.500"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.400 3.600-7 8-7s8 2.600 8 7"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14.500 3v4.500H19M9 11h6M9 14h3M12.500 17.500l1.500 1.500 3-3.500"/></symbol>
+  <symbol id="i-cycle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 14l3-3 2 2 3.500-4M14 9h2.500v2.500"/></symbol>
+  <symbol id="i-rupee" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.500 7.500h7M8.500 10.500h7M9 7.500h2a2.800 2.800 0 0 1 0 5.600H9l5 4.400"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21.500s-7-6.500-7-12a7 7 0 0 1 14 0c0 5.500-7 12-7 12z"/><circle cx="12" cy="9.500" r="2.500"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.500 7l8.500 6.500L20.500 7"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l1.500 5-2.500 1.500a12 12 0 0 0 5.500 5.500l1.500-2.500 5 1.500v4c0 .6-.4 1-1 1C10.500 20 4 13.500 4 5c0-.6.4-1 1-1z"/></symbol>
+  <symbol id="i-family" viewBox="0 0 24 24"><circle cx="7" cy="8" r="1.600"/><circle cx="12" cy="6.500" r="1.800"/><circle cx="17" cy="8" r="1.600"/><path d="M5 17v-4.500a2 2 0 0 1 4 0V17M10 17v-6a2 2 0 0 1 4 0v6M15 17v-4.500a2 2 0 0 1 4 0V17"/></symbol>
+  <symbol id="i-sprig" viewBox="0 0 24 24"><path d="M12 22.500V13" fill="none" stroke="#e8021f" stroke-width="1.600"/><path stroke="none" fill="#121b8f" d="M12 1.500c3.200 3.200 3.200 8 0 11.500-3.200-3.500-3.200-8.300 0-11.500z"/><path stroke="none" fill="#e8021f" d="M2.500 9c4.300-.3 8 2 9 6.500C7.200 16 3.500 13.500 2.500 9z"/><path stroke="none" fill="#121b8f" d="M21.500 10.500c-4.300-.3-8 2-9 6.500 4.300.5 8-2 9-6.500z"/></symbol>
+  <symbol id="i-sprig-mono" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 1.500c3.200 3.200 3.200 8 0 11.500-3.200-3.500-3.200-8.300 0-11.500zM2.500 9c4.300-.3 8 2 9 6.500C7.200 16 3.500 13.500 2.500 9zM21.500 10.500c-4.300-.3-8 2-9 6.500 4.300.5 8-2 9-6.500zM11.500 13h1v10h-1z"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#home" class="logo" aria-label="Blazon Biotek Private Limited">
+      <img class="logo-img" src="images/logo-horizontal.png" width="1200" height="202" alt="Blazon Biotek (P) Ltd.">
+    </a>
+
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+    <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span><span></span><span></span></label>
+
+    <nav class="main-nav" aria-label="Primary">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#therapeutic">Therapeutic Areas</a>
+      <a href="#products">Products</a>
+      <a href="#quality">Quality</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#contact" class="btn btn-primary nav-cta">Enquire Now <svg class="icon"><use href="#i-arrow"/></svg></a>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero-photo" role="img" aria-label="Scientist working at a microscope in a laboratory"></div>
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <p class="hero-eyebrow">Quality <span>·</span> Safety <span>·</span> Better Healthcare</p>
+      <h1>Advancing Healthcare Through Quality <em>Pharmaceuticals</em></h1>
+      <p class="hero-lead"><strong>Blazon Biotek</strong> is committed to delivering quality pharmaceutical solutions designed to support better healthcare outcomes.</p>
+      <div class="btn-row">
+        <a href="#products" class="btn btn-primary">Explore Products <svg class="icon"><use href="#i-arrow"/></svg></a>
+        <a href="#contact" class="btn btn-outline">Contact Us</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-strip">
+    <ul class="container hero-features">
+      <li>
+        <svg class="icon"><use href="#i-calendar"/></svg>
+        <div><strong>Since 2005</strong><span>Incorporated on<br>22 December 2005</span></div>
+      </li>
+      <li>
+        <svg class="icon"><use href="#i-shield"/></svg>
+        <div><strong>Quality Focused</strong><span>Safe &amp; effective<br>medicines</span></div>
+      </li>
+      <li>
+        <svg class="icon"><use href="#i-capsule"/></svg>
+        <div><strong>Pharmaceutical Solutions</strong><span>Medicinal chemicals &amp;<br>botanical products</span></div>
+      </li>
+      <li>
+        <svg class="icon"><use href="#i-wallet"/></svg>
+        <div><strong>Affordable Healthcare</strong><span>Quality medicines<br>at economical prices.</span></div>
+      </li>
+      <li>
+        <svg class="icon"><use href="#i-box"/></svg>
+        <div><strong>Extensive Product Portfolio</strong><span>Across multiple<br>therapeutic categories</span></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="about-media">
+      <div class="about-badge"><span><b>Better</b><br>Health<br>Together</span><svg class="badge-icon"><use href="#i-sprig"/></svg></div>
+    </div>
+
+    <div class="about-copy">
+      <p class="eyebrow">About Blazon Biotek</p>
+      <h2>Committed to <em>Better Healthcare</em></h2>
+      <p><strong>Blazon Biotek Private Limited</strong> is a <span>pharmaceutical company</span> focused on the development and supply of pharmaceutical products across multiple therapeutic categories. The company combines pharmaceutical expertise with a commitment to quality, affordability and regulatory compliance.</p>
+      <ul class="stats">
+        <li><strong>2005</strong><span>Established</span></li>
+        <li><strong>21+</strong><span>Years of Experience</span></li>
+        <li><strong>100+</strong><span>Product Portfolio*</span></li>
+      </ul>
+      <a href="#why" class="btn btn-green">Know More About Us <svg class="icon"><use href="#i-arrow"/></svg></a>
+    </div>
+
+    <aside class="focus-card">
+      <svg class="icon focus-icon"><use href="#i-molecule"/></svg>
+      <div>
+        <h3>Our Therapeutic Focus</h3>
+        <p>We offer a wide range of products across key therapeutic categories including antibiotics, gastrointestinal, analgesics, supplements, antihistamines, respiratory medicines, cardiovascular products and more.</p>
+      </div>
+      <svg class="focus-leaf"><use href="#i-sprig-mono"/></svg>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ THERAPEUTIC AREAS ============ -->
+<section class="therapeutic" id="therapeutic">
+  <div class="container">
+    <p class="eyebrow">Therapeutic Areas</p>
+    <h2>Specialized Care Across Multiple <em>Therapeutic Areas</em></h2>
+
+    <div class="area-grid">
+      <article class="area-card">
+        <span class="area-icon"><svg class="icon"><use href="#i-virus"/></svg></span>
+        <div><h3>Anti-Infectives</h3><p>Antibiotic and antimicrobial pharmaceutical solutions.</p></div>
+      </article>
+      <article class="area-card">
+        <span class="area-icon"><svg class="icon"><use href="#i-lungs"/></svg></span>
+        <div><h3>Respiratory Care</h3><p>Products addressing respiratory and allergic conditions.</p></div>
+      </article>
+      <article class="area-card">
+        <span class="area-icon"><svg class="icon"><use href="#i-joint"/></svg></span>
+        <div><h3>Pain &amp; Inflammation</h3><p>Analgesic, antipyretic and anti-inflammatory products.</p></div>
+      </article>
+      <article class="area-card">
+        <span class="area-icon"><svg class="icon"><use href="#i-brain"/></svg></span>
+        <div><h3>Neurological Care</h3><p>Products supporting neurological and related therapeutic needs.</p></div>
+      </article>
+      <article class="area-card">
+        <span class="area-icon"><svg class="icon"><use href="#i-stomach"/></svg></span>
+        <div><h3>Gastrointestinal Care</h3><p>Solutions for digestive and gastrointestinal conditions.</p></div>
+      </article>
+      <article class="area-card">
+        <span class="area-icon"><svg class="icon"><use href="#i-heart"/></svg></span>
+        <div><h3>Cardiovascular Care</h3><p>Products supporting cardiovascular and blood-pressure management.</p></div>
+      </article>
+      <article class="area-card">
+        <span class="area-icon"><svg class="icon"><use href="#i-leaf"/></svg></span>
+        <div><h3>Nutritional Supplements</h3><p>Vitamins, minerals, calcium, iron and nutritional formulations.</p></div>
+      </article>
+      <article class="area-card">
+        <span class="area-icon"><svg class="icon"><use href="#i-baby"/></svg></span>
+        <div><h3>Pediatric Care</h3><p>Pediatric formulations including syrups, drops and suspensions.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRODUCTS ============ -->
+<section class="products" id="products">
+  <div class="container">
+    <div class="products-head">
+      <div>
+        <p class="eyebrow">Our Pharmaceutical Portfolio</p>
+        <h2>Featured <em>Products</em></h2>
+      </div>
+      <div class="products-tools">
+        <label class="search">
+          <svg class="icon"><use href="#i-search"/></svg>
+          <input type="search" id="product-search" placeholder="Search products by name or form..." aria-label="Search products">
+        </label>
+        <div class="chips" role="group" aria-label="Filter products">
+          <button type="button" class="chip active" data-filter="all">All</button>
+          <button type="button" class="chip" data-filter="Tablets">Tablets</button>
+          <button type="button" class="chip" data-filter="Capsules">Capsules</button>
+          <button type="button" class="chip" data-filter="Syrups &amp; Suspensions">Syrups &amp; Suspensions</button>
+          <button type="button" class="chip" data-filter="Dry Syrups">Dry Syrups</button>
+          <button type="button" class="chip" data-filter="Injections">Injections</button>
+          <button type="button" class="chip" data-filter="Drops">Drops</button>
+          <button type="button" class="chip" data-filter="Other Forms">Other Forms</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-grid" id="product-grid">
+      <article class="product-card" data-cat="antibiotics" style="--c:#1c4fa8">
+        <div class="product-img"><img src="images/products/blazliv-500.jpg" alt="BLAZLIV-500" loading="lazy"></div>
+        <h3><a href="product.html?p=blazliv-500">BLAZLIV-500</a></h3>
+        <span class="tag">Antibiotic</span>
+        <p>Time Tested &amp; Trusted Quinolone for Polymicrobial Infections.</p>
+      </article>
+      <article class="product-card" data-cat="antibiotics" style="--c:#1e88c9">
+        <div class="product-img"><img src="images/products/blazof-200.jpg" alt="BLAZOF-200" loading="lazy"></div>
+        <h3><a href="product.html?p=blazof-200">BLAZOF-200</a></h3>
+        <span class="tag">Antibiotic</span>
+        <p>Successful treatment against bacterial &amp; protozoal infections.</p>
+      </article>
+      <article class="product-card" data-cat="gastrointestinal" style="--c:#3aa845">
+        <div class="product-img"><img src="images/products/raviq-it.jpg" alt="RAVIQ-IT" loading="lazy"></div>
+        <h3><a href="product.html?p=raviq-it">RAVIQ-IT</a></h3>
+        <span class="tag">Gastrointestinal</span>
+        <p>For gastrointestinal disorders.</p>
+      </article>
+      <article class="product-card" data-cat="gastrointestinal" style="--c:#2456b4">
+        <div class="product-img"><img src="images/products/pp-safe-cap.jpg" alt="PP-SAFE" loading="lazy"></div>
+        <h3><a href="product.html?p=pp-safe">PP-SAFE</a></h3>
+        <span class="tag">Probiotic</span>
+        <p>Supports gut health and restoration of gut flora.</p>
+      </article>
+      <article class="product-card" data-cat="neurological" style="--c:#6a3fb5">
+        <div class="product-img"><img src="images/products/blaznerv.jpg" alt="BLAZNERV" loading="lazy"></div>
+        <h3><a href="product.html?p=blaznerv">BLAZNERV</a></h3>
+        <span class="tag">Neurological</span>
+        <p>Neurological therapeutic solution.</p>
+      </article>
+      <article class="product-card" data-cat="supplements" style="--c:#e8622c">
+        <div class="product-img"><img src="images/products/blazcal.jpg" alt="BLAZCAL" loading="lazy"></div>
+        <h3><a href="product.html?p=blazcal">BLAZCAL</a></h3>
+        <span class="tag">Calcium Supplement</span>
+        <p>Calcium-based nutritional support.</p>
+      </article>
+    </div>
+    <p class="no-results" id="no-results" hidden>No products match your search.</p>
+    <p class="result-note" id="result-note" hidden></p>
+
+    <div class="center">
+      <a href="products.html" class="btn btn-primary" id="view-all">View All Products <svg class="icon"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUALITY ============ -->
+<section class="quality" id="quality">
+  <div class="container quality-grid">
+    <div class="quality-intro">
+      <p class="eyebrow">Quality &amp; Compliance</p>
+      <h2>Quality at <em>Every Step</em></h2>
+      <p>Our approach focuses on quality, safety and regulatory compliance throughout the pharmaceutical product lifecycle.</p>
+    </div>
+    <ul class="quality-list">
+      <li><svg class="icon"><use href="#i-shield"/></svg><h3>Quality Assurance</h3><p>Focus on consistent product quality.</p></li>
+      <li><svg class="icon"><use href="#i-user"/></svg><h3>Patient-Centric Approach</h3><p>Products developed with healthcare needs in mind.</p></li>
+      <li><svg class="icon"><use href="#i-doc"/></svg><h3>Regulatory Focus</h3><p>Commitment to applicable standards and compliance.</p></li>
+      <li><svg class="icon"><use href="#i-cycle"/></svg><h3>Continuous Improvement</h3><p>Ongoing focus on improving products and processes.</p></li>
+      <li><svg class="icon"><use href="#i-rupee"/></svg><h3>Economical Pricing</h3><p>Quality medicines at affordable prices.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ WHY ============ -->
+<section class="why" id="why">
+  <div class="container why-grid">
+    <div>
+      <p class="eyebrow">Why Blazon Biotek</p>
+      <h2>Built Around <em>Healthcare Needs</em></h2>
+    </div>
+    <ol class="why-list">
+      <li><span>01</span><h3>Pharmaceutical Expertise</h3><p>Experience across diverse therapeutic categories.</p></li>
+      <li><span>02</span><h3>Extensive Portfolio</h3><p>A broad range of pharmaceutical formulations.</p></li>
+      <li><span>03</span><h3>Quality Focus</h3><p>Emphasis on product quality and regulatory compliance.</p></li>
+      <li><span>04</span><h3>Healthcare Reach</h3><p>Products serving diverse medical and therapeutic requirements.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ MISSION ============ -->
+<section class="mission">
+  <div class="container mission-inner">
+    <div class="mission-icon"><svg class="icon"><use href="#i-family"/></svg></div>
+    <div>
+      <h2>Our Mission</h2>
+      <p>To provide safe, effective, and affordable pharmaceutical products while maintaining the highest standards of quality and regulatory compliance.</p>
+    </div>
+    <svg class="icon mission-leaf"><use href="#i-leaf"/></svg>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="cta">
+  <div class="container cta-inner">
+    <div>
+      <h2>Have a Product Requirement?</h2>
+      <p>Explore our pharmaceutical portfolio and discover products across multiple therapeutic categories.</p>
+    </div>
+    <div class="btn-row">
+      <a href="#products" class="btn btn-green">View Products <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a href="#contact" class="btn btn-outline-light">Send Enquiry <svg class="icon"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="container contact-grid">
+    <div class="contact-info">
+      <h2>Let's Connect</h2>
+      <div class="contact-cols">
+        <address>
+          <svg class="icon"><use href="#i-pin"/></svg>
+          <div>
+            <strong>Blazon Biotek Private Limited</strong>
+            <span class="address-label">Head Office</span>
+            Swasthya Vihar, Opp. Bank of Maharashtra<br>Modinagar, Ghaziabad - 201201
+            <a class="map-link" href="https://maps.app.goo.gl/sro24MqArSBFUtJE8" target="_blank" rel="noopener">View on Google Maps</a>
+            <span class="address-label">Delhi Office</span>
+            1892 New Hariram Market<br>Bhagirath Palace<br>Delhi, India – 110006
+          </div>
+        </address>
+        <ul>
+          <li><svg class="icon"><use href="#i-mail"/></svg><a href="mailto:blazonbiotek@gmail.com">blazonbiotek@gmail.com</a></li>
+          <li><svg class="icon"><use href="#i-phone"/></svg><span><a href="tel:+919837602964">+91-9837602964</a><br><a href="tel:+918445747325">+91-8445747325</a></span></li>
+        </ul>
+      </div>
+    </div>
+
+    <form class="contact-form" action="#" method="post">
+      <div class="form-fields">
+        <input type="text" name="name" placeholder="Full Name *" aria-label="Full Name" required>
+        <input type="tel" name="phone" placeholder="Phone Number *" aria-label="Phone Number" required>
+        <input type="email" name="email" placeholder="Email Address" aria-label="Email Address">
+        <input type="text" name="company" placeholder="Company / Organization" aria-label="Company or Organization">
+        <textarea name="message" placeholder="Message *" aria-label="Message" rows="2" required></textarea>
+      </div>
+      <div class="form-side">
+        <label for="enquiry-type">Enquiry Type *</label>
+        <select id="enquiry-type" name="type" required>
+          <option value="">Select...</option>
+          <option>Product Enquiry</option>
+          <option>Distribution</option>
+          <option>General</option>
+        </select>
+        <button type="submit" class="btn btn-primary">Send Enquiry <svg class="icon"><use href="#i-arrow"/></svg></button>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="#home" class="logo logo-light" aria-label="Blazon Biotek Private Limited">
+        <img class="logo-img" src="images/logo-horizontal.png" width="1200" height="202" alt="Blazon Biotek (P) Ltd.">
+      </a>
+      <p>Pharmaceutical solutions focused on quality, accessibility and better healthcare.</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#quality">Quality</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Product Categories</h4>
+      <ul class="footer-links">
+        <li><a href="#therapeutic">Anti-Infectives</a></li>
+        <li><a href="#therapeutic">Gastrointestinal</a></li>
+        <li><a href="#therapeutic">Pain Management</a></li>
+        <li><a href="#therapeutic">Respiratory</a></li>
+        <li><a href="#therapeutic">Nutritional</a></li>
+        <li><a href="#therapeutic">Cardiovascular</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul class="footer-contact">
+        <li><svg class="icon"><use href="#i-pin"/></svg><a href="https://maps.app.goo.gl/sro24MqArSBFUtJE8" target="_blank" rel="noopener">HO: Swasthya Vihar, Opp. Bank of Maharashtra<br>Modinagar, Ghaziabad - 201201</a></li>
+        <li><svg class="icon"><use href="#i-phone"/></svg><span>+91-9837602964<br>+91-8445747325</span></li>
+        <li><svg class="icon"><use href="#i-mail"/></svg><a href="mailto:blazonbiotek@gmail.com">blazonbiotek@gmail.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>© 2025 Blazon Biotek Private Limited. All Rights Reserved.</p>
+      <p><a href="#">Privacy Policy</a> <span>|</span> <a href="#">Terms &amp; Conditions</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="products.js"></script>
+<script src="site.js"></script>
+<script>
+  // Featured products: the six highlighted products from the price list.
+  // Searching or picking a form looks through the whole list and shows the first matches.
+  (function () {
+    var all = window.BLAZON_PRODUCTS || [];
+    if (!all.length) return; // keep the static cards if the product data did not load
+    var LIMIT = 6;
+    var featured = all.filter(function (p) { return p.featured; }).sort(function (a, b) { return a.featured - b.featured; });
+    featured = featured.concat(all.filter(function (p) { return !p.featured; })).slice(0, LIMIT);
+
+    var grid = document.getElementById('product-grid');
+    var chips = document.querySelectorAll('.chip');
+    var search = document.getElementById('product-search');
+    var empty = document.getElementById('no-results');
+    var note = document.getElementById('result-note');
+    var viewAll = document.getElementById('view-all');
+    var filter = 'all';
+
+    function apply() {
+      var q = search.value.trim();
+      var browsing = !q && filter === 'all';
+      var matches = browsing ? featured : Blazon.filter(all, q, filter);
+      grid.innerHTML = '';
+      matches.slice(0, LIMIT).forEach(function (p) { grid.appendChild(Blazon.card(p)); });
+      empty.hidden = matches.length > 0;
+
+      var params = [];
+      if (q) params.push('q=' + encodeURIComponent(q));
+      if (filter !== 'all') params.push('form=' + encodeURIComponent(filter));
+      viewAll.href = 'products.html' + (params.length ? '?' + params.join('&') : '');
+      note.hidden = browsing || matches.length <= LIMIT;
+      note.textContent = 'Showing ' + LIMIT + ' of ' + matches.length + ' matching products.';
+      viewAll.firstChild.textContent = browsing ? 'View All Products ' : 'View All Results ';
+    }
+
+    chips.forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        chips.forEach(function (c) { c.classList.remove('active'); });
+        chip.classList.add('active');
+        filter = chip.dataset.filter;
+        apply();
+      });
+    });
+    search.addEventListener('input', apply);
+    apply();
+
+    // Arriving from a product page (index.html?enquiry=NAME#contact): pre-fill the enquiry form
+    var enquiry = new URLSearchParams(location.search).get('enquiry');
+    if (enquiry) {
+      var form = document.querySelector('.contact-form');
+      form.elements.message.value = 'I would like to enquire about ' + enquiry + '.';
+      form.elements.type.value = 'Product Enquiry';
+    }
+  })();
+</script>
+</body>
+</html>
