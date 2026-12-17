@@ -33,7 +33,9 @@ jobs:
             --exclude ".gitignore" \
             --exclude "*.yml" \
             --exclude ".git/workspaces" \
-            --exclude "*.md"
+            --exclude "*.md" \
+            --exclude "dist/*" \
+            --exclude "assets/*"
 
       - name: Invalidate CloudFront
         run: |
